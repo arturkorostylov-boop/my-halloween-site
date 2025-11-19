@@ -1,0 +1,477 @@
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.poppins-medium {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.poppins-semibold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.poppins-black {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+ul {
+    padding-left: none;
+    list-style: none;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+
+    background-image: linear-gradient(90deg, #588349 0%, #838149 100%);
+
+}
+
+.container {
+    max-width: 968px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.flx {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header {
+    min-height: 72px;
+}
+
+.logo {
+    display: flex;
+    column-gap: 8px;
+    align-items: center;
+}
+
+.logo span {
+    font-size: 16px;
+    line-height: 24px;
+    color: #F2F3F2;
+    text-transform: uppercase;
+}
+
+header nav ul {
+    column-gap: 48px;
+}
+
+header nav ul li a {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    text-transform: capitalize;
+    color: #FFFFFF;
+    transition: all 0.75s ease-in-out;
+}
+
+header nav ul li a:hover {
+    color: #c38572;
+}
+
+main {
+    padding-top: 80px;
+}
+
+.hero {
+    gap: 64px;
+}
+
+.hero-img {}
+
+.info {}
+
+.info h2 {
+    font-size: 20px;
+    line-height: 30px;
+    text-transform: uppercase;
+    color: #F8F8FD;
+    margin-bottom: 12px;
+}
+
+.info h1 {
+    font-size: 64px;
+    line-height: 109%;
+    color: #F2F3F2;
+    margin-bottom: 24px;
+}
+
+.info h1 span:hover {
+    display: inline-block;
+    animation: shiver infinite ease-in-out 1s;
+}
+
+@keyframes shiver {
+    0% {
+        transform: translate(1px, 2px) rotate(2deg);
+        color: red;
+    }
+
+    25% {
+        transform: translate(-1px, 1px) rotate(-1deg);
+        color: yellow;
+    }
+
+    50% {
+        transform: translate(2px, -1px) rotate(0deg);
+        color: blue;
+    }
+
+    100% {
+        transform: translate(0px, 2px) rotate(-2deg);
+        color: green;
+    }
+}
+
+.info p {
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 56px;
+    color: #D8DAD7;
+}
+
+.info button {
+    padding: 16px 24px;
+    width: 123px;
+    height: 55px;
+    background: #F4511E;
+    border-radius: 8px;
+    border: none;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 22px;
+    color: #FFFFFF;
+    transition: all 0.75s ease-in-out;
+
+}
+
+.info button:hover {
+    color: #F4511E;
+    background-color: #FFFFFF;
+    scale: 1.2;
+}
+
+.favourite,
+.trick {
+    padding-top: 180px;
+    flex-direction: column;
+    padding-bottom: 56px;
+}
+
+.trick.flx.container {
+    max-width: 712px;
+}
+
+.favourite h3,
+.trick h3,
+.arrivals h3 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 54px;
+    color: #F2F3F2;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.products {
+    /*border: 2px solid black; */
+    column-gap: 112px;
+}
+
+.arrivals.flx {
+    flex-direction: column;
+}
+
+.arrivals .products {
+    width: 100%;
+}
+
+.trick .products,
+.arrivals .products {
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 56px;
+    row-gap: 64px;
+}
+
+.products article {
+    width: 200px;
+
+}
+
+.trick .products article {
+    text-align: center;
+    width: 200px;
+    height: 241px;
+    background: linear-gradient(136.16deg, #4D7240 12.91%, #727140 87.68%);
+    border-radius: 24px;
+    padding-top: 20px;
+}
+
+.trick .products article img {
+    margin-bottom: 12px;
+}
+
+.products h4 {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: center;
+    color: #F2F3F2;
+    margin-bottom: 4px;
+}
+
+.products p {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: #D8DAD7;
+    margin-bottom: 8px;
+}
+
+.trick .products article p {
+    font-size: 11px;
+    line-height: 16px;
+    color: #8A9188;
+
+}
+
+.trick .products article span {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: #F2F3F2;
+
+}
+
+.discount {
+    background: linear-gradient(136.16deg, #4D7240 12.91%, #727140 87.68%);
+    border-radius: 24px;
+    padding-left: 120px;
+    padding-right: 180px;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    width: 968px;
+    /* width: 100%; */
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.discount h2 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 36px;
+    text-align: center;
+    color: #F2F3F2;
+
+}
+
+.discount .info button {
+    width: fit-content;
+}
+
+.about h3 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 54px;
+    color: #F2F3F2;
+    margin-bottom: 50px;
+}
+
+.about p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #D8DAD7;
+    margin-bottom: 32px;
+}
+
+.about div:first-child {
+    max-width: 390px;
+}
+
+.about button {
+    padding: 16px 24px;
+    min-width: 123px;
+    height: 55px;
+    background: #F4511E;
+    border-radius: 8px;
+    border: none;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 22px;
+    color: #FFFFFF;
+    transition: all 0.75s ease-in-out;
+
+}
+
+.about button:hover {
+    color: #F4511E;
+    background-color: #FFFFFF;
+    scale: 1.2;
+}
+
+.arrivals article {
+    width: 307px;
+    height: 321px;
+    background: linear-gradient(136.16deg, #4D7240 12.91%, #727140 87.68%);
+    border-radius: 16px;
+    text-align: center;
+    padding-top: 32px;
+    position: relative;
+}
+
+.arrivals article p {
+    font-size: 14px;
+    line-height: 21px;
+    color: #8A9188;
+
+}
+
+.arrivals article ins {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #F2F3F2;
+    text-decoration: none;
+    margin-inline: 4px;
+}
+
+.arrivals article del {
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 20px;
+    text-decoration-line: line-through;
+    margin-inline: 4px;
+    color: #F4511E;
+}
+
+.arrivals article::before {
+    content: "New";
+
+    position: absolute;
+    width: 45px;
+    height: 28px;
+    left: 24px;
+    top: 24px;
+
+    /* first-color */
+    background: #F4511E;
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer {
+    min-height: 300px;
+    padding-top: 100px;
+    background-image: url(./images/Casper-left.png), url(./images/Casper-right.png);
+    background-repeat: no-repeat;
+    background-position: left bottom, right bottom;
+}
+
+footer section {
+    /* background-color: #fff; */
+    flex-direction: column;
+}
+
+footer h3 {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+footer h3 span {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #F2F3F2;
+
+}
+
+footer p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #D8DAD7;
+    margin-bottom: 20px;
+}
+
+.social {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+}
+
+.social a {
+    width: 24px;
+    height: 24px;
+    background-repeat: no-repeat;
+    border-radius: 4px;
+    background-position: center center;
+}
+
+a.facebook {
+    background-image: url(./images/facebook.svg), linear-gradient(136.16deg, #4D7240 12.91%, #727140 87.68%);
+}
+
+a.instagram {
+    background-image: url(./images/instagram.svg), linear-gradient(136.16deg, #4D7240 12.91%, #727140 87.68%);
+}
+
+a.twitter {
+    background-image: url(./images/twitter.svg), linear-gradient(136.16deg, #4D7240 12.91%, #727140 87.68%);
+
+}
